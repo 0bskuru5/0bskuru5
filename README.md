@@ -1,101 +1,72 @@
-<!-- Cyberpunk Hacker Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Obskuru5%20%F0%9F%92%BB&fontAlign=center&fontColor=00FF00&fontSize=45&animation=twinkling&color=003300,000000" />
-</p>
+# Natnael Sendeku (Obskuru5)
 
-<!-- Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E1FF&center=true&vCenter=true&width=600&lines=Hey+I'm+Natnael+(Obskuru5);Ethical+Hacker+%7C+Pentester+%7C+Developer;Mentor+at+BiT+CodeSphere;Always+watching+the+packets..." />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0B1220,101B30&height=180&section=header&text=OBSKURU5&fontSize=48&fontColor=E6EDF3&fontAlignY=38&desc=Security%20Research%20%7C%20Application%20Security%20%7C%20Open%20Source&descAlignY=60&descSize=14](https://capsule-render.vercel.app/api?type=waving\&color=0B1220,101B30\&height=180\&section=header\&text=OBSKURU5\&fontSize=48\&fontColor=E6EDF3\&fontAlignY=38\&desc=Security%20Research%20%7C%20Application%20Security%20%7C%20Open%20Source\&descAlignY=60\&descSize=14)" width="100%" />
+\</p>
 
-<!-- Dynamic Badges -->
-<p align="center">
-  <a href="https://github.com/0bskuru5"><img src="https://komarev.com/ghpvc/?username=0bskuru5&style=flat-square&color=F700FF&label=Views" /></a>
-  <a href="https://twitter.com/Obskuru5"><img src="https://img.shields.io/twitter/follow/Obskuru5?style=flat-square&logo=twitter&color=1DA1F2" /></a>
-  <a href="https://tryhackme.com/p/Obskuru5"><img src="https://img.shields.io/badge/TryHackMe-Obskuru5-red?style=flat-square&logo=tryhackme" /></a>
-  <a href="https://github.com/0bskuru5"><img src="https://img.shields.io/github/followers/0bskuru5?style=flat-square&label=GitHub&color=purple" /></a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/0bskuru5](https://github.com/0bskuru5)">\<img src="[https://komarev.com/ghpvc/?username=0bskuru5&style=flat-square&color=334155&label=Profile+Views](https://komarev.com/ghpvc/?username=0bskuru5\&style=flat-square\&color=334155\&label=Profile+Views)" />\</a>
+&#x20; \<a href="[https://tryhackme.com/p/Obskuru5](https://tryhackme.com/p/Obskuru5)">\<img src="[https://img.shields.io/badge/TryHackMe-Profile-212C42?style=flat-square&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Profile-212C42?style=flat-square\&logo=tryhackme)" />\</a>
+&#x20; \<a href="[https://linkedin.com/in/natnael-sendeku](https://linkedin.com/in/natnael-sendeku)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)" />\</a>
+\</p>
 
----
+## About
 
-## 🧠 Who TF is Obskuru5?
+I'm Natnael, a cybersecurity practitioner and BSc Cybersecurity student interested in understanding how systems fail, how vulnerabilities emerge, and how software can be made more secure.
 
-```txt
-┌──(root㉿obskuru5)-[~]
-└─$ whoami
+My experience includes penetration testing and application security, alongside mentoring aspiring security practitioners through **BiT CodeSphere**.
 
-🌐  Natnael Sendeku
-💀  Cybersecurity Engineer / Full-Stack Web Dev / Bug Hunter / CTF player
-🎓  Mentor @ BiT CodeSphere | 6+ Years in the Game
-🧬  Passionate about Hacking, AI, Networks, and Underground Systems
-```
+I enjoy working across the offensive security and software development space, building practical skills through hands-on labs, security research, and open-source contributions.
 
----
+- 🔐 Focus: Web Application Security, Penetration Testing, API Security
+- 🛠️ Interests: Vulnerability Research, Secure Development, Security Automation
+- 👨‍🏫 Mentor at BiT CodeSphere
+- 🌱 Currently exploring: API Security, Application Security, and Security Engineering
+- 🤝 Interested in meaningful open-source collaboration.
 
-## 🔍 Recon
+## Technical Skills
 
-| 🔭 Area           | 💡 Stack / Tools                             |
-| ----------------- | -------------------------------------------- |
-| 🧠 Cyber Ops      | Burp Suite, Hydra, Nmap, Wireshark, Gobuster |
-| ⚙️ Dev            | Python, Bash, JS, Flask, Tailwind, Node      |
-| 🛠️ Infrastructure | Linux (Kali/Arch), Docker, GitHub Actions    |
-| 🎯 Platforms      | TryHackMe, HackTheBox, VulnHub               |
+| Area             | Technologies & Tools                           |
+| ---------------- | ---------------------------------------------- |
+| Web Security     | Burp Suite, OWASP Top 10, API Testing          |
+| Network Security | Nmap, Wireshark, Network Enumeration           |
+| Security Testing | Metasploit, Gobuster, Vulnerability Assessment |
+| Programming      | Python, Bash, JavaScript                       |
+| Development      | Flask, Node.js, Git                            |
+| Infrastructure   | Linux, Docker, GitHub Actions                  |
+| Platforms        | Hack The Box, TryHackMe, VulnHub               |
 
----
+## Areas of Interest
 
-## ⚔️ Arsenal
+- **Application Security:** Identifying and understanding vulnerabilities in modern web applications and APIs.
+- **Penetration Testing:** Reconnaissance, enumeration, exploitation, and security assessment.
+- **Security Research:** Investigating vulnerabilities and developing practical security solutions.
+- **Secure Development:** Building software with security integrated into the development process.
+- **Open Source:** Learning through real-world codebases, reviewing implementations, and contributing improvements.
 
-```bash
-~$ cat toolset.txt
+## Selected Work
 
-[x] Payload Injector
-[x] API Validator (SQLi, XSS, RCE)
-[x] Custom RE Tools
-[x] OSINT Snoopers
-[x] Packet Sniffers
-[x] Bash / Python Exploits
-```
+| Project                                                                        | Description                                                                          |
+| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| [HTB Web Pentester Notes](https://github.com/0bskuru5/HTB-Web-Pentester-Notes) | Practical notes and documentation from web penetration testing studies.              |
+| [HTB JCSA Notes](https://github.com/0bskuru5/Htb-JCSA)                         | Technical notes from hands-on cybersecurity training.                                |
+| [IBM Security](https://github.com/0bskuru5/ibmsecurity)                        | Exploring and contributing bug fixes to an established security automation codebase. |
 
----
+## GitHub Activity
 
-## 📈 GitHub Stats (Live & Dynamic)
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=0bskuru5&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=0bskuru5\&show_icons=true\&theme=github_dark\&hide_border=true)" />   \<img height="165" src="[https://streak-stats.demolab.com?user=0bskuru5&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=0bskuru5\&theme=github-dark-blue\&hide_border=true)" /> \</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0bskuru5&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
-  <img src="https://streak-stats.demolab.com?user=0bskuru5&theme=tokyonight&hide_border=true" height="160"/>
-</p>
+\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=0bskuru5&bg_color=0d1117&color=8b949e&line=388bfd&point=58a6ff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=0bskuru5\&bg_color=0d1117\&color=8b949e\&line=388bfd\&point=58a6ff\&area=true\&hide_border=true)" /> \</p>
 
----
+## Connect
 
-## 🌐 GitHub Activity Graph
+\<p align="center">
+&#x20; \<a href="[https://github.com/0bskuru5](https://github.com/0bskuru5)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+&#x20; \<a href="[https://linkedin.com/in/natnael-sendeku](https://linkedin.com/in/natnael-sendeku)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
+&#x20; \<a href="[https://twitter.com/Obskuru5](https://twitter.com/Obskuru5)">\<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" />\</a>
+&#x20; \<a href="[https://tryhackme.com/p/Obskuru5](https://tryhackme.com/p/Obskuru5)">\<img src="[https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge\&logo=tryhackme\&logoColor=white)" />\</a>
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0bskuru5&bg_color=000000&color=00FF00&line=39FF14&point=00FF00&area=true&hide_border=true&custom_title=Obskuru5%20Activity%20%F0%9F%94%91%20%7C%20Cyber%20Pulse" />
-</p>
-
----
-
-## ☎️ Contact Me in the Wild
-
-
-<p align="center">
-  <a href="https://github.com/0bskuru5" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0bskuru5-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/Obskuru5" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-Obskuru5-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
-  <a href="https://tryhackme.com/p/Obskuru5" target="_blank">
-    <img src="https://img.shields.io/badge/TryHackMe-Obskuru5-EF0000?style=for-the-badge&logo=tryhackme&logoColor=white" />
-  </a>
-  <a href="https://et.linkedin.com/in/natnael-sendeku" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Natnael-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://cybertalents.com/account/profile/me" target="_blank">
-    <img src="https://img.shields.io/badge/CyberTalents-Obskuru5-00FF00?style=for-the-badge&logo=cybertalents&logoColor=white" />
-  </a>
-</p>
-
----
-
-> 💬 _"In a world full of logs and firewalls, I still find a way in."_
+\<p align="center">
+&#x20; \<i>Understanding systems. Finding weaknesses. Building better security.\</i>
+\</p>
