@@ -1,68 +1,81 @@
-# Natnael Sendeku | Obskuru5
+# Natnael Sendeku
+### `Obskuru5` · Cybersecurity · Application Security · Open Source
 
-![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0B1220,101B30&height=180&section=header&text=OBSKURU5&fontSize=48&fontColor=E6EDF3&fontAlignY=38&desc=Security%20Research%20%7C%20Application%20Security%20%7C%20Open%20Source&descAlignY=60&descSize=14)
+![Obskuru5 Banner](https://capsule-render.vercel.app/api?type=waving&height=160&section=header&color=0B1220,142B48&text=OBSKURU5&fontSize=46&fontColor=EAF2FF&fontAlignY=38&desc=SECURITY%20RESEARCH%20%2F%20APPLICATION%20SECURITY%20%2F%20OPEN%20SOURCE&descSize=12&descAlignY=60)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=0bskuru5&style=flat-square&color=334155&label=Profile+Views)](https://github.com/0bskuru5)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-212C42?style=flat-square&logo=tryhackme)](https://tryhackme.com/p/Obskuru5)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/natnael-sendeku)
+<p align="left">
+  <a href="https://github.com/0bskuru5"><img src="https://komarev.com/ghpvc/?username=0bskuru5&style=flat-square&color=334155&label=VISITORS" /></a>
+  <a href="https://tryhackme.com/p/Obskuru5"><img src="https://img.shields.io/badge/TryHackMe-Obskuru5-212C42?style=flat-square&logo=tryhackme" /></a>
+  <a href="https://linkedin.com/in/natnael-sendeku"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" /></a>
+</p>
 
-## About
+## 01 / Introduction
 
-I'm Natnael, a cybersecurity practitioner and BSc Cybersecurity student interested in understanding how systems fail, how vulnerabilities emerge, and how software can be made more secure.
+I'm Natnael, a cybersecurity practitioner and BSc Cybersecurity student.
 
-My experience includes penetration testing and application security, alongside mentoring aspiring security practitioners through **BiT CodeSphere**.
+My work and interests sit at the intersection of offensive security and software engineering. I have experience in penetration testing and application security, and I enjoy investigating vulnerabilities, understanding application internals, and improving software security.
 
-I enjoy working across offensive security and software development, building practical skills through hands-on labs, security research, and open-source contributions.
+I also mentor aspiring cybersecurity practitioners through **BiT CodeSphere**.
 
-- **Focus:** Web Application Security, Penetration Testing, API Security
-- **Interests:** Vulnerability Research, Secure Development, Security Automation
-- **Mentorship:** BiT CodeSphere
-- **Currently exploring:** API Security and Security Engineering
-- **Open to:** Meaningful open-source collaboration
+- **Primary focus:** Web & API Security
+- **Professional interests:** Penetration Testing, Application Security
+- **Community:** Cybersecurity Mentor at BiT CodeSphere
+- **Current direction:** Security Engineering and Open-Source Development
 
-## Technical Skills
+## 02 / Technical Stack
 
-| Area | Technologies & Tools |
+| Domain | Tools & Technologies |
 |---|---|
-| Web Security | Burp Suite, OWASP Top 10, API Testing |
-| Network Security | Nmap, Wireshark, Network Enumeration |
-| Security Testing | Metasploit, Gobuster, Vulnerability Assessment |
+| Application Security | Burp Suite, OWASP Top 10, API Testing |
+| Network Security | Nmap, Wireshark |
+| Security Assessment | Metasploit, Gobuster |
 | Programming | Python, Bash, JavaScript |
 | Development | Flask, Node.js, Git |
 | Infrastructure | Linux, Docker, GitHub Actions |
-| Platforms | Hack The Box, TryHackMe, VulnHub |
+| Practical Labs | Hack The Box, TryHackMe, VulnHub |
 
-## Areas of Interest
+## 03 / Selected Projects
 
-- **Application Security:** Identifying vulnerabilities in modern web applications and APIs.
-- **Penetration Testing:** Reconnaissance, enumeration, exploitation, and security assessment.
-- **Security Research:** Investigating vulnerabilities and developing practical security solutions.
-- **Secure Development:** Integrating security into the software development lifecycle.
-- **Open Source:** Reviewing codebases, fixing bugs, and contributing improvements.
+**[HTB Web Pentester Notes](https://github.com/0bskuru5/HTB-Web-Pentester-Notes)**
 
-## Selected Work
+Technical notes, methodology, and practical learning from web penetration testing.
 
-| Project | Description |
+**[HTB JCSA Notes](https://github.com/0bskuru5/Htb-JCSA)**
+
+Documentation and hands-on learning across cybersecurity fundamentals.
+
+**[IBM Security Contribution](https://github.com/IBM-Security/ibmsecurity/pull/)**
+
+Submitted a bug-fix contribution addressing reverse-proxy stanza comparison when comparing different reverse-proxy IDs.
+
+## 04 / GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=0bskuru5&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=0bskuru5&theme=github-dark-blue&hide_border=true" />
+</p>
+
+## 05 / Beyond the Code
+
+- Mentoring cybersecurity learners.
+- Exploring application and API security.
+- Contributing fixes to established open-source projects.
+- Building practical security knowledge through hands-on research.
+
+## 06 / Find Me
+
+| Platform | Profile |
 |---|---|
-| [HTB Web Pentester Notes](https://github.com/0bskuru5/HTB-Web-Pentester-Notes) | Practical notes from web penetration testing studies. |
-| [HTB JCSA Notes](https://github.com/0bskuru5/Htb-JCSA) | Technical documentation from cybersecurity training. |
-| [IBM Security](https://github.com/0bskuru5/ibmsecurity) | Open-source security automation project contribution. |
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=0bskuru5&show_icons=true&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=0bskuru5&theme=github-dark-blue&hide_border=true)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=0bskuru5&bg_color=0d1117&color=8b949e&line=388bfd&point=58a6ff&area=true&hide_border=true)
-
-## Connect
-
-- GitHub: [@0bskuru5](https://github.com/0bskuru5)
-- LinkedIn: [Natnael Sendeku](https://linkedin.com/in/natnael-sendeku)
-- X: [@Obskuru5](https://twitter.com/Obskuru5)
-- TryHackMe: [Obskuru5](https://tryhackme.com/p/Obskuru5)
+| GitHub | [@0bskuru5](https://github.com/0bskuru5) |
+| LinkedIn | [Natnael Sendeku](https://linkedin.com/in/natnael-sendeku) |
+| X | [@Obskuru5](https://twitter.com/Obskuru5) |
+| TryHackMe | [Obskuru5](https://tryhackme.com/p/Obskuru5) |
 
 ---
 
-*Understanding systems. Finding weaknesses. Building better security.*
+<p align="center">
+  <sub>Understand the system. Question the implementation. Improve the security.</sub>
+</p>
